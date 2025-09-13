@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashley's Calendar - Task Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#667eea" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Ashley Calendar" />
+  </head>
+  <body>
+    <div class="container">
+        <header>
+          <h1>Ashley's Calendar</h1>
+          <div class="controls">
+            <span id="currentMonth"></span>
+          </div>
+        </header>
+
+
+      <div class="calendar-container">
+        <div class="calendar-header">
+          <div class="day-header">MON</div>
+          <div class="day-header">TUE</div>
+          <div class="day-header">WED</div>
+          <div class="day-header">THU</div>
+          <div class="day-header">FRI</div>
+          <div class="day-header">SAT</div>
+          <div class="day-header">SUN</div>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+
+    </div>
+
+    <!-- Note Modal -->
+    <div id="noteModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modalTitle">Day Notes</h3>
+        <div id="modalDate"></div>
+        <div id="modalNotes"></div>
+
+        <!-- Add Note Form -->
+        <div class="add-note-form" id="addNoteForm" style="display: none;">
+          <h4>Add Note or Task</h4>
+          <input
+            type="text"
+            id="newNoteTitle"
+            placeholder="Title (optional)"
+            maxlength="50"
+          />
+          <textarea
+            id="newNoteContent"
+            placeholder="Note content"
+            maxlength="200"
+            required
+          ></textarea>
+          <select id="newNoteRepeat">
+            <option value="none">No Repeat</option>
+            <option value="daily">Daily</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+            <option value="yearly">Yearly</option>
+          </select>
+          <select id="newTaskColor">
+            <option value="">No Color (Note Only)</option>
+            <option value="#ff6b6b">Red Task</option>
+            <option value="#4ecdc4">Teal Task</option>
+            <option value="#45b7d1">Blue Task</option>
+            <option value="#96ceb4">Green Task</option>
+            <option value="#feca57">Yellow Task</option>
+            <option value="#ff9ff3">Pink Task</option>
+            <option value="#a55eea">Purple Task</option>
+            <option value="#ffa726">Orange Task</option>
+          </select>
+          <div class="form-toggle">
+            <label class="toggle-switch">
+              <input type="checkbox" id="showInDayToggle" checked>
+              <span class="toggle-slider"></span>
+            </label>
+            <span class="toggle-label">Show in day box</span>
+          </div>
+          <div class="form-actions">
+            <button id="saveNote">Save</button>
+            <button id="cancelNote">Cancel</button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button id="addNoteToDay">Add Note or Task</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

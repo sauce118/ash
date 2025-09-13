@@ -1,0 +1,48 @@
+{
+  "name": "Ashley's Calendar - Task & Note Tracker",
+  "short_name": "Ashley Calendar",
+  "description": "A beautiful calendar app with day-specific task tracking and repeating note management. Click any day to add notes that can repeat daily, weekly, monthly, or yearly.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "scope": "./",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "utilities",
+    "lifestyle"
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4MCIgaGVpZ2h0PSI3MjAiIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyODAiIGhlaWdodD0iNzIwIiBmaWxsPSIjZjhmOWZhIi8+CjxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByeD0iMTUiIGZpbGw9IndoaXRlIi8+CjxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTIwIiByeD0iMTUiIGZpbGw9IiM2NjdlZWEiLz4KPHRleHQgeD0iNjQwIiB5PSIxMTAiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Bc2hsZXkncyBDYWxlbmRhcjwvdGV4dD4KPC9zdmc+Cg==",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiM2NjdlZWEiLz4KPHBhdGggZD0iTTQ4IDY0SDE0NFYxMjhINDRWNjRaIiBmaWxsPSJ3aGl0ZSIvPgo8Y2lyY2xlIGN4PSI2NCIgY3k9IjgwIiByPSI0IiBmaWxsPSIjNjY3ZWVhIi8+CjxjaXJjbGUgY3g9IjEyOCIgY3k9IjgwIiByPSI0IiBmaWxsPSIjNjY3ZWVhIi8+CjxjaXJjbGUgY3g9IjY0IiBjeT0iMTA0IiByPSI0IiBmaWxsPSIjNjY3ZWVhIi8+CjxjaXJjbGUgY3g9IjEyOCIgY3k9IjEwNCIgcj0iNCIgZmlsbD0iIzY2N2VlYSIvPgo8dGV4dCB4PSI5NiIgeT0iMTQwIiBmaWxsPSIjNjY3ZWVhIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5OdPC90ZXh0Pgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiM2NjdlZWEiLz4KPHBhdGggZD0iTTEyOCAxNjBIMzg0VjM1MkgxMjhWMTYwWiIgZmlsbD0id2hpdGUiLz4KPGNpcmNsZSBjeD0iMTY4IiBjeT0iMjEwIiByPSIxMiIgZmlsbD0iIzY2N2VlYSIvPgo8Y2lyY2xlIGN4PSIzNDQiIGN5PSIyMTAiIHI9IjEyIiBmaWxsPSIjNjY3ZWVhIi8+CjxjaXJjbGUgY3g9IjE2OCIgY3k9IjI3NiIgcj0iMTIiIGZpbGw9IiM2NjdlZWEiLz4KPGNpcmNsZSBjeD0iMzQ0IiBjeT0iMjc2IiByPSIxMiIgZmlsbD0iIzY2N2VlYSIvPgo8dGV4dCB4PSIyNTYiIHk9IjM4MCIgZmlsbD0iIzY2N2VlYSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+TnTwvdGV4dD4KPC9zdmc+Cg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "version": "1.7.1",
+  "version_name": "1.7.1"
+}
